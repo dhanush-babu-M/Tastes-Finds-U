@@ -1,0 +1,1114 @@
+/* --- Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures consistent box model across all elements */
+}
+
+html {
+    scroll-behavior: smooth; /* Enhances UX for anchor links */
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Clean, modern, highly readable */
+    line-height: 1.6;
+    color: #212529; /* Deep charcoal, almost black for primary text */
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); /* Ultra-soft, breathable background */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+    -webkit-font-smoothing: antialiased; /* Smoother font rendering on macOS */
+    -moz-osx-font-smoothing: grayscale; /* Smoother font rendering on Firefox */
+}
+
+/* --- Global Utilities --- */
+.container {
+    max-width: 1300px; /* Slightly wider for a more expansive feel */
+    margin: 0 auto;
+    padding: 0 2.5rem; /* Generous side padding */
+}
+
+a {
+    text-decoration: none;
+    color: #FF7043; /* Warm, inviting 'Coral Sunset' for links */
+    transition: color 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); /* Natural transition for links */
+}
+
+a:hover {
+    color: #5E35B1; /* Deep 'Amethyst Purple' on hover */
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif; /* Elegant, traditional feel for titles */
+    margin-bottom: 1rem;
+    color: #212529; /* Consistent dark text for headings */
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* --- Section Formatting --- */
+.section-padding {
+    padding: 80px 0; /* Consistent vertical spacing for sections */
+}
+
+.section-title {
+    font-size: 3.2em; /* Larger, more impactful section titles */
+    text-align: center;
+    margin-bottom: 15px; /* More space below title */
+    color: #5E35B1; /* Deep Amethyst Purple for section titles */
+    position: relative;
+    padding-bottom: 15px; /* Space for the underline */
+    letter-spacing: 1px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px; /* Wider underline */
+    height: 4px; /* Thicker underline */
+    background-color: #FF7043; /* Coral Sunset for underline */
+    border-radius: 5px;
+}
+
+.section-subtitle {
+    font-size: 1.4em; /* Clearer, more prominent subtitle */
+    text-align: center;
+    color: #6c757d; /* Muted grey for descriptions */
+    margin-bottom: 60px; /* More space below subtitle */
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Buttons --- */
+.btn-primary, .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 30px; /* More generous padding */
+    border-radius: 50px; /* Pill shape */
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); /* Smooth, natural transition */
+    border: none;
+    cursor: pointer;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background-color: #FF7043; /* Coral Sunset */
+    color: #f8f9fa; /* Off-white text */
+    box-shadow: 0 8px 20px rgba(255, 112, 67, 0.4); /* Deeper shadow */
+}
+
+.btn-primary:hover {
+    background-color: #5E35B1; /* Amethyst Purple */
+    color: #f8f9fa;
+    box-shadow: 0 12px 30px rgba(94, 53, 177, 0.5); /* Even deeper shadow on hover */
+    transform: translateY(-5px); /* More pronounced lift */
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #FF7043; /* Coral Sunset border */
+    color: #FF7043; /* Coral Sunset text */
+}
+
+.btn-secondary:hover {
+    background-color: #FF7043; /* Coral Sunset fill */
+    color: #f8f9fa;
+    transform: translateY(-5px);
+}
+
+.btn-primary i, .btn-secondary i {
+    margin-left: 10px; /* More space for icon */
+    font-size: 0.9em;
+}
+
+/* --- Main Header --- */
+.main-header {
+    background-color: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+    padding: 25px 0; /* More vertical padding */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Softer, broader shadow */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(8px); /* Stronger blur for futuristic feel */
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2.5em; /* Larger, more impactful logo */
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.logo a {
+    color: #5E35B1; /* Deep Amethyst Purple for logo */
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: flex;
+    align-items: center;
+}
+
+.logo a:hover {
+    color: #FF7043; /* Coral Sunset on hover */
+    transform: scale(1.05); /* Slightly more zoom */
+}
+
+.main-nav .nav-list {
+    display: flex;
+    gap: 40px; /* More space between nav items */
+}
+
+.main-nav .nav-link {
+    color: #212529; /* Dark text for nav links */
+    font-weight: 500;
+    position: relative;
+    padding: 8px 0; /* More vertical padding */
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.main-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px; /* Thicker underline */
+    background-color: #FF7043; /* Coral Sunset for underline */
+    transition: width 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.main-nav .nav-link:hover::after,
+.main-nav .nav-link.active::after {
+    width: 100%;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 110%; /* Slightly lower to ensure spacing */
+    left: 0;
+    background-color: #ffffff; /* White background for dropdown */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Stronger shadow */
+    border-radius: 12px; /* Softer rounded corners */
+    min-width: 200px; /* Wider dropdown */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px); /* More pronounced slide-down effect */
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out, visibility 0.4s;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 12px 25px; /* More padding in dropdown items */
+    color: #212529; /* Dark text */
+    font-weight: 400;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.dropdown-menu li a:hover {
+    background-color: rgba(94, 53, 177, 0.08); /* Light purple hover background */
+    color: #5E35B1; /* Amethyst Purple text on hover */
+}
+
+.dropdown-icon {
+    margin-left: 8px; /* More space */
+    font-size: 0.85em;
+    transition: transform 0.3s ease-in-out;
+}
+
+.dropdown:hover .dropdown-icon {
+    transform: rotate(180deg);
+}
+
+/* Social dropdown specific styles */
+.social-dropdown li a {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* More space */
+}
+.social-dropdown li a i {
+    font-size: 1.2em; /* Slightly larger social icons */
+}
+
+.mobile-nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2em; /* Larger toggle icon */
+    color: #FF7043; /* Coral Sunset color */
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.mobile-nav-toggle:hover {
+    transform: scale(1.15); /* More pronounced scale */
+}
+
+/* --- Hero Section (Front Page Banner) --- */
+.hero-section {
+    position: relative;
+    height: 90vh; /* Taller hero section for more impact */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f8f9fa; /* Light text for readability */
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #FFC107 0%, #FF7043 100%); /* Golden Sun to Coral Sunset gradient */
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('./IMAges/hero-bg.jpg'); /* Your chosen background image */
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.6) grayscale(20%); /* Slightly darker and desaturated for depth */
+    z-index: 1;
+    animation: zoomPan 25s infinite alternate ease-in-out; /* Slower, more dynamic animation */
+}
+
+@keyframes zoomPan {
+    0% {
+        transform: scale(1) translateX(0);
+        background-position: 0% 50%;
+    }
+    100% {
+        transform: scale(1.15) translateX(-5%); /* Slight zoom and pan */
+        background-position: 100% 50%;
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px; /* Wider content area */
+    padding: 40px; /* More padding */
+    background-color: rgba(0, 0, 0, 0.4); /* Slightly darker, more transparent overlay */
+    border-radius: 20px; /* More pronounced rounded corners */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4); /* Deeper, softer shadow */
+    animation: fadeInScaleUp 1.2s cubic-bezier(0.23, 1, 0.32, 1) forwards; /* Smoother, slightly delayed animation */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+@keyframes fadeInScaleUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.hero-title {
+    font-size: 5.5em; /* Significantly larger hero title */
+    margin-bottom: 25px;
+    font-weight: 700;
+    letter-spacing: 3px; /* Wider letter spacing for elegance */
+    color: #f8f9fa; /* Light text */
+    text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.4); /* Stronger text shadow */
+    line-height: 1.1;
+}
+
+.hero-tagline {
+    font-size: 1.8em; /* Larger, more impactful tagline */
+    margin-bottom: 50px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    color: rgba(255, 255, 255, 0.95); /* Better readability */
+    font-weight: 300; /* Lighter weight for contrast */
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px; /* More space */
+    width: 100%;
+    max-width: 550px; /* Wider search box */
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(255, 255, 255, 0.98); /* Near opaque white for input clarity */
+    border-radius: 50px;
+    padding: 10px; /* More padding */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* Stronger shadow */
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 15px 25px; /* More generous input padding */
+    border: none;
+    outline: none;
+    font-size: 1.2em; /* Larger input font */
+    border-radius: 50px;
+    background: transparent;
+    color: #212529; /* Dark text for input */
+}
+
+.search-input::placeholder {
+    color: #888;
+    opacity: 0.8;
+}
+
+.search-button {
+    background-color: #FF7043; /* Coral Sunset */
+    color: #f8f9fa; /* Light text */
+    border: none;
+    border-radius: 50%;
+    padding: 18px; /* Larger button */
+    font-size: 1.3em; /* Larger icon */
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px; /* Larger button size */
+    height: 60px;
+}
+
+.search-button:hover {
+    background-color: #5E35B1; /* Amethyst Purple */
+    transform: scale(1.1); /* More pronounced scale */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Subtle shadow on hover */
+}
+
+.hero-scroll-indicator {
+    position: absolute;
+    bottom: 40px; /* Higher position */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.1em; /* Larger text */
+    color: rgba(255, 255, 255, 0.8); /* Brighter color */
+    animation: bounce 2s infinite;
+}
+
+.hero-scroll-indicator i {
+    margin-top: 8px; /* More space */
+    font-size: 1.5em; /* Larger icon */
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-15px); /* More bounce */
+    }
+    60% {
+        transform: translateY(-7px);
+    }
+}
+
+/* --- Featured Recipes Section --- */
+.featured-recipes {
+    background-color: #f9f9f9; /* Light background */
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Slightly wider min-width */
+    gap: 40px; /* More generous gap */
+    padding-top: 30px; /* More space from section title */
+}
+
+.recipe-card {
+    background-color: #ffffff; /* Crisp white card background */
+    border-radius: 16px; /* Softer rounded corners */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Clearer shadow */
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: flex;
+    flex-direction: column;
+    position: relative; /* For the subtle border glow */
+
+    /* Subtle border glow on hover */
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 16px;
+        border: 2px solid transparent;
+        background: linear-gradient(45deg, #FF7043, #5E35B1) border-box;
+        -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        pointer-events: none; /* Important for clickability */
+    }
+}
+
+.recipe-card:hover {
+    transform: translateY(-12px) rotateZ(1deg); /* Subtle lift with slight rotation */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2); /* More prominent shadow */
+}
+
+.recipe-card:hover::after {
+    opacity: 1; /* Show glow on hover */
+}
+
+.recipe-image {
+    width: 100%;
+    height: 220px; /* Slightly taller images */
+    object-fit: cover;
+    border-bottom: 1px solid #e0e6ed; /* Softer border color */
+    transition: transform 0.5s ease;
+}
+
+.recipe-card:hover .recipe-image {
+    transform: scale(1.1); /* More pronounced zoom */
+}
+
+.card-content {
+    padding: 28px; /* More internal padding */
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center; /* Center align content in cards */
+}
+
+.card-content h3 {
+    font-size: 1.8em; /* Larger card titles */
+    margin-bottom: 12px;
+    color: #5E35B1; /* Amethyst Purple for card titles */
+}
+
+.card-content p {
+    font-size: 0.98em; /* Slightly larger text */
+    color: #6c757d; /* Muted grey for descriptions */
+    margin-bottom: 25px; /* More space before button */
+    flex-grow: 1; /* Allow paragraph to take available space */
+}
+
+.card-content .btn-primary {
+    width: fit-content; /* Adjust button width to content */
+    margin: 0 auto; /* Center button */
+}
+
+.view-all-recipes {
+    text-align: center;
+    margin-top: 80px; /* More space for the 'view all' button */
+}
+
+/* --- About Section --- */
+.about-section {
+    background: linear-gradient(135deg, #2c3e50 0%, #4a6c8e 100%); /* Dark gradient background */
+    color: #f8f9fa; /* Light text */
+}
+
+.about-section .section-title,
+.about-section .section-subtitle,
+.about-section h3 {
+    color: #f8f9fa; /* Light text for headings in this section */
+}
+
+.about-section .section-title::after {
+    background-color: #FFC107; /* Golden Sun accent for underline */
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 60px; /* More space between image and text */
+    flex-wrap: wrap;
+    padding-top: 30px; /* Space from section titles */
+}
+
+.about-image {
+    flex: 1;
+    min-width: 350px; /* Larger minimum width for image */
+    position: relative;
+    border-radius: 16px; /* Consistent rounded corners */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px; /* Consistent rounded corners */
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.about-image:hover img {
+    transform: scale(1.08); /* More pronounced zoom */
+}
+
+.about-text {
+    flex: 2;
+    min-width: 350px;
+}
+
+.about-text h3 {
+    font-size: 2.5em; /* Larger heading */
+    margin-bottom: 25px; /* More space */
+}
+
+.about-text p {
+    font-size: 1.15em; /* Larger, more readable text */
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.95); /* Better readability */
+    line-height: 1.7;
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    background-color: #f9f9f9; /* Light background */
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Slightly wider min-width */
+    gap: 60px; /* More generous gap */
+    align-items: flex-start;
+    padding-top: 30px; /* Space from section title */
+}
+
+.contact-form {
+    background-color: #ffffff; /* White background */
+    padding: 45px; /* More padding */
+    border-radius: 16px; /* Consistent rounded corners */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Clearer shadow */
+}
+
+.form-group {
+    margin-bottom: 30px; /* More space between form groups */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px; /* More space below label */
+    font-weight: 600;
+    color: #212529; /* Dark text */
+    font-size: 1.05em; /* Slightly larger label font */
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px; /* More padding */
+    border: 1px solid #e0e6ed; /* Softer border color */
+    border-radius: 8px; /* Soft rounded corners for inputs */
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05em; /* Larger input font */
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #FF7043; /* Coral Sunset on focus */
+    box-shadow: 0 0 0 4px rgba(255, 112, 67, 0.25); /* More pronounced focus glow */
+}
+
+.submit-btn {
+    width: 100%;
+    font-size: 1.2em; /* Larger submit button font */
+    padding: 18px 0; /* More padding */
+}
+
+.contact-info {
+    background-color: #5E35B1; /* Amethyst Purple background */
+    color: #f8f9fa; /* Light text */
+    padding: 45px; /* More padding */
+    border-radius: 16px; /* Consistent rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* Align text to start */
+}
+
+.contact-info h3 {
+    font-size: 2.5em; /* Larger heading */
+    margin-bottom: 30px; /* More space */
+    color: #f8f9fa; /* Light text */
+}
+
+.contact-info p {
+    margin-bottom: 20px; /* More space */
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.05em; /* Slightly larger text */
+    color: rgba(255, 255, 255, 0.95); /* Better readability */
+}
+
+.contact-info p i {
+    color: #FFC107; /* Golden Sun for icons */
+    font-size: 1.3em; /* Larger icons */
+}
+
+.contact-info a {
+    color: #f8f9fa; /* Light text for links */
+    text-decoration: underline;
+    transition: color 0.3s ease-in-out;
+}
+
+.contact-info a:hover {
+    color: #FFC107; /* Golden Sun on hover */
+}
+
+.social-links {
+    margin-top: 40px; /* More space */
+    display: flex;
+    gap: 20px; /* More space between icons */
+    justify-content: flex-start; /* Align social icons to start */
+    width: 100%; /* Ensure they take full width for alignment */
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px; /* Larger social icons */
+    height: 55px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.18); /* Slightly less opaque */
+    color: #f8f9fa; /* Light text */
+    font-size: 1.6em; /* Larger icon font */
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.social-icon:hover {
+    background-color: #FF7043; /* Coral Sunset on hover */
+    transform: translateY(-7px) scale(1.15); /* More pronounced lift and scale */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #212529; /* Deep charcoal background */
+    color: rgba(255, 255, 255, 0.85); /* Brighter white for readability */
+    padding: 45px 0 25px; /* More padding */
+    text-align: center;
+    border-top-left-radius: 16px; /* Consistent rounded corners */
+    border-top-right-radius: 16px;
+    margin-top: 80px; /* More space from content above */
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.15); /* Subtle top shadow */
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px; /* More space */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo {
+    font-size: 2.2em; /* Larger logo */
+    font-weight: 700;
+    color: #FF7043; /* Coral Sunset for logo */
+    letter-spacing: 1.5px;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 35px; /* More space */
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-nav li a {
+    color: rgba(255, 255, 255, 0.75); /* Brighter for readability */
+    font-weight: 400;
+    transition: color 0.3s ease-in-out;
+}
+
+.footer-nav li a:hover {
+    color: #FFC107; /* Golden Sun on hover */
+}
+
+.footer-bottom {
+    margin-top: 35px; /* More space */
+    padding-top: 25px; /* More padding */
+    border-top: 1px solid rgba(255, 255, 255, 0.15); /* Slightly more prominent border */
+    font-size: 0.95em; /* Slightly larger text */
+    color: rgba(255, 255, 255, 0.65); /* Brighter */
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+    .hero-title {
+        font-size: 4.5em;
+    }
+    .section-title {
+        font-size: 2.8em;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.98);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        padding: 20px 0;
+        border-radius: 8px;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-20px);
+        transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    }
+
+    .main-nav.nav-open {
+        display: flex;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .main-nav .nav-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .main-nav .nav-link {
+        padding: 10px 0;
+        font-size: 1.1em;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        border-top: 1px solid #eee;
+        margin-top: 10px;
+        padding-top: 10px;
+        background-color: rgba(0, 0, 0, 0.03);
+        border-radius: 0;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .mobile-nav-toggle {
+        display: block;
+    }
+
+    .hero-title {
+        font-size: 3.8em; /* Slightly smaller hero title */
+    }
+
+    .hero-tagline {
+        font-size: 1.4em;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px; /* Reduced gap */
+    }
+    .about-image, .about-text {
+        min-width: unset; /* Remove min-width to allow better wrapping */
+        width: 90%; /* Adjust width for better mobile stacking */
+        margin: 0 auto;
+    }
+    .about-text p, .about-text h3 {
+        text-align: center;
+    }
+    .about-text .btn-secondary {
+        margin: 0 auto; /* Center button */
+    }
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px; /* Reduced gap */
+    }
+    .contact-form, .contact-info {
+        padding: 35px; /* Reduced padding */
+    }
+    .contact-info p, .social-links {
+        justify-content: center; /* Center align items in contact info */
+    }
+    .social-links {
+        flex-wrap: wrap; /* Allow wrapping */
+    }
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 2.5em;
+        padding-bottom: 10px;
+    }
+    .section-title::after {
+        width: 60px;
+        height: 3px;
+    }
+
+    .section-subtitle {
+        font-size: 1.1em;
+        margin-bottom: 40px;
+    }
+
+    .hero-section {
+        height: 80vh; /* Shorter hero section */
+    }
+
+    .hero-title {
+        font-size: 3em; /* Smaller hero title */
+        letter-spacing: 2px;
+    }
+
+    .hero-tagline {
+        font-size: 1.2em;
+        margin-bottom: 40px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        padding: 12px;
+        border-radius: 15px; /* Slightly more rounded */
+        max-width: 400px;
+    }
+
+    .search-input {
+        margin-bottom: 12px;
+        padding: 12px 18px;
+        font-size: 1em;
+        border-radius: 8px; /* Less rounded for stacked input */
+    }
+
+    .search-button {
+        width: 50px; /* Smaller button */
+        height: 50px;
+        font-size: 1.1em;
+        padding: 12px;
+        border-radius: 8px; /* Less rounded for stacked input */
+    }
+
+    .hero-scroll-indicator {
+        bottom: 30px;
+        font-size: 1em;
+    }
+    .hero-scroll-indicator i {
+        font-size: 1.2em;
+    }
+
+    .recipe-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .recipe-image {
+        height: 180px; /* Shorter images */
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+    .card-content h3 {
+        font-size: 1.6em;
+    }
+    .card-content p {
+        font-size: 0.9em;
+        margin-bottom: 15px;
+    }
+    .view-all-recipes {
+        margin-top: 60px;
+    }
+
+    .about-section .about-text h3 {
+        font-size: 2em;
+        margin-bottom: 15px;
+    }
+    .about-section .about-text p {
+        font-size: 1em;
+        margin-bottom: 15px;
+    }
+    .contact-form {
+        padding: 30px;
+    }
+    .contact-info {
+        padding: 30px;
+    }
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.4em;
+    }
+    .main-footer {
+        padding: 30px 0 15px;
+        margin-top: 60px;
+    }
+    .footer-logo {
+        font-size: 2em;
+    }
+    .footer-nav {
+        gap: 20px;
+    }
+    .footer-bottom {
+        margin-top: 20px;
+        padding-top: 15px;
+        font-size: 0.85em;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem; /* Smaller padding for tiny screens */
+    }
+    .logo {
+        font-size: 2em;
+    }
+    .mobile-nav-toggle {
+        font-size: 1.6em;
+    }
+    .hero-section {
+        height: 70vh;
+    }
+    .hero-content {
+        padding: 25px;
+        border-radius: 15px;
+    }
+    .hero-title {
+        font-size: 2.2em;
+        letter-spacing: 1.5px;
+        margin-bottom: 15px;
+    }
+    .hero-tagline {
+        font-size: 1em;
+        margin-bottom: 30px;
+    }
+    .search-box {
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .search-input {
+        margin-bottom: 10px;
+        padding: 10px 15px;
+    }
+    .search-button {
+        width: 45px;
+        height: 45px;
+        font-size: 1em;
+    }
+    .hero-scroll-indicator {
+        bottom: 20px;
+        font-size: 0.85em;
+    }
+    .hero-scroll-indicator i {
+        font-size: 1em;
+    }
+
+    .recipe-grid {
+        grid-template-columns: 1fr; /* Single column on smallest screens */
+        gap: 25px;
+    }
+    .recipe-card {
+        margin: 0 10px; /* Add some side margin */
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Lighter shadow for mobile */
+    }
+    .recipe-image {
+        height: 160px;
+    }
+    .card-content h3 {
+        font-size: 1.4em;
+    }
+    .card-content p {
+        font-size: 0.85em;
+    }
+
+    .about-content {
+        gap: 25px;
+    }
+    .about-image {
+        width: 100%;
+    }
+    .about-text h3 {
+        font-size: 1.8em;
+    }
+    .about-text p {
+        font-size: 0.9em;
+    }
+    .contact-grid {
+        gap: 30px;
+    }
+    .contact-form, .contact-info {
+        padding: 20px;
+    }
+    .contact-info h3 {
+        font-size: 2em;
+        margin-bottom: 20px;
+    }
+    .contact-info p {
+        font-size: 0.9em;
+        margin-bottom: 10px;
+    }
+    .social-links {
+        margin-top: 25px;
+        gap: 15px;
+    }
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2em;
+    }
+    .footer-nav {
+        gap: 10px;
+    }
+}

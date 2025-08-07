@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taste Finds U - Discover Your Next Favorite Recipe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <h1 class="logo"><a href="index.html">Taste Finds U</a></h1>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="#about-section" class="nav-link">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Recipes <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="breakfast.html">Breakfast</a></li>
+                            <li><a href="lunch.html">Lunch</a></li>
+                            <li><a href="dinner.html">Dinner</a></li>
+                            <li><a href="desserts.html">Desserts</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#contact-section" class="nav-link">Contact</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Media <i class="fas fa-chevron-down dropdown-icon"></i></a>
+                        <ul class="dropdown-menu social-dropdown">
+                            <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                            <li><a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a></li>
+                            <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                            <li><a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Welcome to Taste Finds U</h2>
+            <p class="hero-tagline">Your journey to delicious culinary creations begins here. Discover recipes that inspire joy!</p>
+
+            <form action="#" class="search-box">
+                <input type="text" placeholder="Search for recipes..." aria-label="Search Recipes" class="search-input">
+                <button type="submit" class="search-button"><i class="fas fa-search"></i></button>
+            </form>
+
+            <div class="hero-scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-recipes section-padding">
+        <div class="container">
+            <h2 class="section-title">Featured Recipes</h2>
+            <p class="section-subtitle">Hand-picked culinary delights for your next meal.</p>
+            <div class="recipe-grid">
+                <div class="recipe-card">
+                    <img src="./IMAges/ICE/ICE 1.jpg" alt="Decadent Chocolate Brownies" class="recipe-image">
+                    <div class="card-content">
+                        <h3>Decadent Chocolate Brownies</h3>
+                        <p>Rich, fudgy, and intensely chocolatey brownies perfect for any sweet craving. A classic dessert that never disappoints.</p>
+                        <a href="recipe-detail-brownie.html" class="btn-primary">View Recipe <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="./IMAges/ICE/ICE 5.jpg" alt="Savory Herb-Crusted Chicken" class="recipe-image">
+                    <div class="card-content">
+                        <h3>Savory Herb-Crusted Chicken</h3>
+                        <p>Tender chicken breast coated in a fragrant herb crust, baked to golden perfection. A simple yet elegant main course.</p>
+                        <a href="recipe-detail-chicken.html" class="btn-primary">View Recipe <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="./IMAges/ICE/ICE 3.jpg" alt="Creamy Vegan Pasta Primavera" class="recipe-image">
+                    <div class="card-content">
+                        <h3>Creamy Vegan Pasta Primavera</h3>
+                        <p>A vibrant and healthy pasta dish loaded with fresh spring vegetables and a luscious, dairy-free cream sauce.</p>
+                        <a href="recipe-detail-pasta.html" class="btn-primary">View Recipe <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="./IMAges/ICE/ICE 4.jpg" alt="Fluffy Blueberry Pancakes" class="recipe-image">
+                    <div class="card-content">
+                        <h3>Fluffy Blueberry Pancakes</h3>
+                        <p>Start your day right with these light and airy pancakes bursting with juicy blueberries. A breakfast favorite for all ages.</p>
+                        <a href="recipe-detail-pancakes.html" class="btn-primary">View Recipe <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all-recipes">
+                <a href="#" class="btn-secondary">Explore All Recipes <i class="fas fa-book-open"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-section" class="about-section section-padding">
+        <div class="container about-container">
+            <h2 class="section-title">Our Story</h2>
+            <p class="section-subtitle">Crafting culinary experiences since day one.</p>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./IMAges/Chef logo.png" alt="Chef preparing food">
+                </div>
+                <div class="about-text">
+                    <h3>Passion for Food, Crafted for You</h3>
+                    <p>At **Taste Finds U**, we believe that food is more than just sustenance – it's an experience, a memory, and a way to connect. Our journey began with a simple idea: to create a comprehensive platform where food enthusiasts, from novice cooks to seasoned chefs, can find inspiration and joy in the kitchen.</p>
+                    <p>We curate a diverse collection of recipes, ensuring each one is tested, delicious, and easy to follow. From quick weeknight dinners to elaborate festive meals, we've got you covered. Join our community and let's explore the wonderful world of flavors together!</p>
+                    <a href="#" class="btn-secondary">Learn More <i class="fas fa-info-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-section" class="contact-section section-padding">
+        <div class="container contact-container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you!</p>
+            <div class="contact-grid">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary submit-btn">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Foodie Lane, Culinary City, Tasteville</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@tastefindsu.com">info@tastefindsu.com</a></p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.twitter.com" target="_blank" aria-label="Twitter" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com" target="_blank" aria-label="YouTube" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-logo">Taste Finds U</div>
+            <ul class="footer-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about-section">About</a></li>
+                <li><a href="#">Recipes</a></li>
+                <li><a href="#contact-section">Contact</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            © <span id="current-year"></span> Taste Finds U. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Update copyright year dynamically
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile navigation toggle
+        const mobileNavToggle = document.querySelector('.mobile-nav-toggle');
+        const mainNav = document.querySelector('.main-nav');
+
+        mobileNavToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('nav-open');
+            mobileNavToggle.querySelector('i').classList.toggle('fa-bars');
+            mobileNavToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Close mobile nav when a link is clicked
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (mainNav.classList.contains('nav-open')) {
+                    mainNav.classList.remove('nav-open');
+                    mobileNavToggle.querySelector('i').classList.remove('fa-times');
+                    mobileNavToggle.querySelector('i').classList.add('fa-bars');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
